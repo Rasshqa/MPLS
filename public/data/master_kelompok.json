@@ -1,0 +1,138 @@
+{
+  "widyatama": {
+    "nama": "Widyatama",
+    "mentor": [
+      { "nama": "Mutia Nur Kamilah", "foto": "https://placehold.co/150" },
+      { "nama": "Nufitri Amelia P", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-widyatama"
+  },
+  "dirgantara": {
+    "nama": "Dirgantara",
+    "mentor": [
+      { "nama": "Erika Larisa", "foto": "https://placehold.co/150" },
+      { "nama": "Chairunnisa Salsabila P", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-dirgantara"
+  },
+  "prakasa": {
+    "nama": "Prakasa",
+    "mentor": [
+      { "nama": "M. Nizar Khadafi", "foto": "https://placehold.co/150" },
+      { "nama": "Zahra Muktafia Nurjaman", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-prakasa"
+  },
+  "yudisthara": {
+    "nama": "Yudisthara",
+    "mentor": [
+      { "nama": "Kikania Rebee M", "foto": "https://placehold.co/150" },
+      { "nama": "Shofi Siti Nur M", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-yudisthara"
+  },
+  "satyawira": {
+    "nama": "Satyawira",
+    "mentor": [
+      { "nama": "Rashqa Andrean Fitrah s", "foto": "https://placehold.co/150" },
+      { "nama": "Rasya Anjani Putri", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-satyawira"
+  },
+  "pitaloka": {
+    "nama": "Pitaloka",
+    "mentor": [
+      { "nama": "Meilani Setiawan", "foto": "https://placehold.co/150" },
+      { "nama": "Ghiyas Innamul Haq", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-pitaloka"
+  },
+  "swaraloka": {
+    "nama": "Swaraloka",
+    "mentor": [
+      { "nama": "Nadia Awalia", "foto": "https://placehold.co/150" },
+      { "nama": "Amsya Nurhafiza", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-swaraloka"
+  },
+  "laskara": {
+    "nama": "Laskara",
+    "mentor": [
+      { "nama": "Hanny Inayah", "foto": "https://placehold.co/150" },
+      { "nama": "Siti Chinthya Nur Amalia", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-laskara"
+  },
+  "arkana": {
+    "nama": "Arkana",
+    "mentor": [
+      { "nama": "Nesya Kirani Nurrofi", "foto": "https://placehold.co/150" },
+      { "nama": "Sakila Khumaira Riswanti", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-arkana"
+  },
+  "cakrabuana": {
+    "nama": "Cakrabuana",
+    "mentor": [
+      { "nama": "Widiyati", "foto": "https://placehold.co/150" },
+      { "nama": "Fania Ramdhan", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-cakrabuana"
+  },
+  "jagrawala": {
+    "nama": "Jagrawala",
+    "mentor": [
+      { "nama": "Rengganis Salindri S", "foto": "https://placehold.co/150" },
+      { "nama": "Vanesha Deliana Fitri", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-jagrawala"
+  },
+  "mahaprana": {
+    "nama": "Mahaprana",
+    "mentor": [
+      { "nama": "Nacila Septyana", "foto": "https://placehold.co/150" },
+      { "nama": "Aura Seftiani", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-mahaprana"
+  },
+  "prakerti": {
+    "nama": "Prakerti",
+    "mentor": [
+      { "nama": "Suci Fitriani", "foto": "https://placehold.co/150" },
+      { "nama": "Fuzia Septirhamdona", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-prakerti"
+  },
+  "nirmala": {
+    "nama": "Nirmala",
+    "mentor": [
+      { "nama": "Nikeisha Laiqa F", "foto": "https://placehold.co/150" },
+      { "nama": "Kayla Ramadhani Putri", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-nirmala"
+  },
+  "adistira": {
+    "nama": "Adistira",
+    "mentor": [
+      { "nama": "Jihan Nuraeni", "foto": "https://placehold.co/150" },
+      { "nama": "Dinda Yasma F", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-adistira"
+  },
+  "larastika": {
+    "nama": "Larastika",
+    "mentor": [
+      { "nama": "Siti Apipah", "foto": "https://placehold.co/150" },
+      { "nama": "Syafa Keyla Anjani", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-larastika"
+  },
+  "wiratama": {
+    "nama": "Wiratama",
+    "mentor": [
+      { "nama": "Ridho Priatna", "foto": "https://placehold.co/150" },
+      { "nama": "Resti Suswanti", "foto": "https://placehold.co/150" }
+    ],
+    "link_wa": "https://chat.whatsapp.com/example-wiratama"
+  }
+}
