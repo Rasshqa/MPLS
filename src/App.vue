@@ -30,35 +30,59 @@ const JURUSAN_LIST = [
     label: 'MPLB',
     fullName: 'Manajemen Perkantoran & Layanan Bisnis',
     file: 'mplb.json',
-    svgPath: 'M4 21V5a2 2 0 012-2h12a2 2 0 012 2v16M4 21h16M9 21v-4a2 2 0 012-2h2a2 2 0 012 2v4m-8-8h.01M15 13h.01M11 9h.01M15 9h.01'
+    color: 'var(--olive)',
+    // Briefcase / office desk icon
+    svgPaths: [
+      'M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z',
+      'M16 3H8a2 2 0 00-2 2v2h12V5a2 2 0 00-2-2z'
+    ]
   },
   {
     key: 'akkul',
     label: 'AKKUL',
     fullName: 'Akuntansi & Keuangan Lembaga',
     file: 'akkul.json',
-    svgPath: 'M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z'
+    color: 'var(--gold)',
+    // Calculator icon
+    svgPaths: [
+      'M9 7H6a2 2 0 00-2 2v9a2 2 0 002 2h12a2 2 0 002-2V9a2 2 0 00-2-2h-3',
+      'M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2H9z',
+      'M9 14h.01M12 14h.01M15 14h.01M9 17h.01M12 17h.01M15 17h.01M9 11h6'
+    ]
   },
   {
     key: 'ps',
     label: 'PS',
     fullName: 'Pemasaran',
     file: 'ps.json',
-    svgPath: 'M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z'
+    color: 'var(--red-accent)',
+    // Megaphone/marketing icon
+    svgPaths: [
+      'M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z'
+    ]
   },
   {
     key: 'tjkt',
     label: 'TJKT',
     fullName: 'Teknik Jaringan Komputer & Telekomunikasi',
     file: 'tjkt.json',
-    svgPath: 'M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9'
+    color: 'var(--black)',
+    // Server/network icon
+    svgPaths: [
+      'M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2',
+      'M12 8h.01M12 16h.01'
+    ]
   },
   {
     key: 'pplg',
     label: 'PPLG',
     fullName: 'Pengembangan Perangkat Lunak & Gim',
     file: 'pplg.json',
-    svgPath: 'M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4'
+    color: 'var(--olive-dark)',
+    // Code brackets icon
+    svgPaths: [
+      'M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z'
+    ]
   }
 ]
 
@@ -67,13 +91,14 @@ const activeJurusan = computed(() => JURUSAN_LIST.find(j => j.key === selectedJu
 // ================================================================
 // SEARCH LOGIC
 // ================================================================
+const hasSearched   = computed(() => searchQuery.value.trim().length > 0)
 const filteredSiswa = computed(() => {
-  if (!searchQuery.value.trim()) return siswaData.value
+  if (!hasSearched.value) return siswaData.value
   const q = searchQuery.value.toLowerCase()
-  return siswaData.value.filter(s =>
-    s.nama.toLowerCase().includes(q) ||
-    s.id.toLowerCase().includes(q)
-  )
+  return siswaData.value.filter(s => {
+    const nama = String(s.nama || '').toLowerCase()
+    return nama.includes(q)
+  })
 })
 
 // ================================================================
@@ -190,8 +215,8 @@ onUnmounted(() => {
         <!-- Marquee Band -->
         <div class="hero-band">
           <div class="hero-band-text">
-            PANCABANA PANCAWALUYA &bull; MPLS 2026 &bull; SMKN 1 CIANJUR &bull;
-            PANCABANA PANCAWALUYA &bull; MPLS 2026 &bull; SMKN 1 CIANJUR &bull;
+            NAWASENA PANCABANA &bull; MPLS 2026 &bull; SMKN 1 CIANJUR &bull;
+            NAWASENA PANCABANA &bull; MPLS 2026 &bull; SMKN 1 CIANJUR &bull;
           </div>
         </div>
 
@@ -250,9 +275,9 @@ onUnmounted(() => {
               class="jurusan-card"
               @click="pilihJurusan(j)"
             >
-              <div class="jurusan-card-icon">
-                <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" viewBox="0 0 24 24">
-                  <path :d="j.svgPath" />
+              <div class="jurusan-card-icon" :style="{ background: j.color }">
+                <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                  <path v-for="(p, i) in j.svgPaths" :key="i" :d="p" />
                 </svg>
               </div>
               <div class="jurusan-card-label">{{ j.label }}</div>
@@ -273,58 +298,70 @@ onUnmounted(() => {
       <!-- ============================================================
            SEARCH PAGE
            ============================================================ -->
-      <div v-else-if="currentStep === 'search'" key="search">
+      <div v-else-if="currentStep === 'search'" key="search" class="search-page">
 
-        <!-- Search Page Top Bar -->
+        <!-- Sticky Search Header -->
         <div class="search-page-topbar">
-          <div class="search-area">
-            <div class="search-page-header">
-              <div>
-                <button class="btn-back" @click="kembali">
-                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                    <path d="M19 12H5M12 19l-7-7 7-7"/>
-                  </svg>
-                  KEMBALI
-                </button>
-              </div>
-              <div style="text-align: right;">
-                <div class="search-jurusan-title">{{ activeJurusan?.label }}</div>
+          <div class="search-topbar-inner">
+
+            <!-- Jurusan branding strip -->
+            <div class="search-jurusan-brand">
+              <button class="btn-back" @click="kembali">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                KEMBALI
+              </button>
+
+              <div class="search-jurusan-info">
+                <div class="search-jurusan-label">{{ activeJurusan?.label }}</div>
                 <div class="search-jurusan-sub">{{ activeJurusan?.fullName }}</div>
               </div>
             </div>
 
             <!-- Search Input -->
             <div class="search-wrapper">
-              <svg class="search-icon-left" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <svg class="search-icon-left" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
               </svg>
               <input
                 v-model="searchQuery"
                 type="text"
                 class="search-input"
-                placeholder="Ketik nama atau ID pendaftaran..."
+                placeholder="Ketik nama siswa..."
                 autofocus
               />
-              <button v-if="searchQuery" class="search-clear" @click="searchQuery = ''">
-                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <button v-if="searchQuery" class="search-clear" @click="searchQuery = ''" title="Hapus pencarian">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path d="M18 6L6 18M6 6l12 12"/>
                 </svg>
               </button>
             </div>
 
-            <!-- Result Meta -->
+            <!-- Meta bar: berubah konteksnya saat mencari vs tidak mencari -->
             <div v-if="!isLoading && !fetchError" class="result-meta-bar">
-              <span class="result-meta-text">HASIL PENCARIAN</span>
-              <span class="result-meta-count">{{ filteredSiswa.length }} SISWA</span>
+              <template v-if="hasSearched">
+                <span class="result-meta-text">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:inline-block;vertical-align:middle;margin-right:4px;">
+                    <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                  </svg>
+                  HASIL UNTUK "{{ searchQuery }}"
+                </span>
+                <span class="result-meta-count">{{ filteredSiswa.length }} DITEMUKAN</span>
+              </template>
+              <template v-else>
+                <span class="result-meta-text">DAFTAR SISWA JURUSAN</span>
+                <span class="result-meta-count">{{ siswaData.length }} SISWA</span>
+              </template>
             </div>
           </div>
         </div>
 
         <!-- Results Area -->
-        <div class="search-area" style="padding-top: 0;">
+        <div class="search-results-area">
 
           <!-- Loading -->
-          <div v-if="isLoading" class="state-box" style="padding: 4rem 2rem;">
+          <div v-if="isLoading" class="state-box">
             <div class="spinner-wrap">
               <div class="spinner"></div>
               <div class="spinner-text">MEMUAT DATA {{ activeJurusan?.label }}...</div>
@@ -345,33 +382,38 @@ onUnmounted(() => {
           <!-- Result List -->
           <div v-else-if="filteredSiswa.length > 0" class="result-list">
             <button
-              v-for="siswa in filteredSiswa"
+              v-for="(siswa, index) in filteredSiswa"
               :key="siswa.id"
               class="student-card"
               @click="bukaModal(siswa)"
             >
-              <div class="student-avatar">{{ siswa.nama.charAt(0) }}</div>
-              <div>
+              <div class="student-rank">{{ index + 1 }}</div>
+              <div class="student-avatar">{{ String(siswa.nama || '?').charAt(0).toUpperCase() }}</div>
+              <div class="student-info">
                 <div class="student-name">{{ siswa.nama }}</div>
-                <div class="student-group">{{ siswa.id }} &bull; {{ siswa.kelompok }}</div>
+                <div class="student-group">
+                  <span class="student-id-tag">{{ siswa.id }}</span>
+                  <span>&bull;</span>
+                  <span style="text-transform: capitalize;">{{ siswa.kelompok }}</span>
+                </div>
               </div>
               <div class="student-arrow-right">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path d="M9 18l6-6-6-6"/>
                 </svg>
               </div>
             </button>
           </div>
 
-          <!-- Empty State -->
-          <div v-else class="state-box">
+          <!-- Empty State (hanya muncul saat ada query tapi tidak ada hasil) -->
+          <div v-else-if="hasSearched" class="state-box">
             <div class="state-icon">
               <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="52" height="52">
                 <path d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
               </svg>
             </div>
-            <div class="state-title">SISWA TIDAK DITEMUKAN</div>
-            <div class="state-desc">Coba gunakan kata kunci atau ejaan yang berbeda.</div>
+            <div class="state-title">TIDAK DITEMUKAN</div>
+            <div class="state-desc">Tidak ada siswa dengan nama "{{ searchQuery }}".<br>Coba gunakan ejaan yang berbeda.</div>
           </div>
 
         </div>
@@ -384,7 +426,7 @@ onUnmounted(() => {
     <footer class="site-footer">
       <div class="footer-inner">
         <span class="footer-text">&copy; 2026 PANITIA MPLS SMKN 1 CIANJUR. ALL RIGHTS RESERVED.</span>
-        <span class="footer-gold">PANCABANA PANCAWALUYA</span>
+        <span class="footer-gold">NAWASENA PANCABANA</span>
       </div>
     </footer>
 
