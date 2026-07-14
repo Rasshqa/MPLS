@@ -1,7 +1,722 @@
 [
-  { "id": "AKKUL-001", "nama": "Aditya Bagus Setiawan", "kelompok": "widyatama" },
-  { "id": "AKKUL-002", "nama": "Bella Cahyani Putri", "kelompok": "widyatama" },
-  { "id": "AKKUL-003", "nama": "Chandra Kusuma", "kelompok": "dirgantara" },
-  { "id": "AKKUL-004", "nama": "Diani Safitri", "kelompok": "dirgantara" },
-  { "id": "AKKUL-005", "nama": "Erlangga Firmansyah", "kelompok": "prakasa" }
+    {
+        "id": "AKK1-001",
+        "nama": "Ahmad Zahran",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-002",
+        "nama": "Altha Hail Falah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-003",
+        "nama": "Annisya Octavia Handayani",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-004",
+        "nama": "Aziz Iskandar",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-005",
+        "nama": "Baghea Niyan",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-006",
+        "nama": "Bilka Rahma Agustiani",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-007",
+        "nama": "Dawiah Husniah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-008",
+        "nama": "Dela Juliawati",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-009",
+        "nama": "Fanny Zahrani Ardiansyah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-010",
+        "nama": "Fidelya Elnaeem Sheerlyn",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-011",
+        "nama": "Gya Hayfaaqilla Alfathiya Hermawan",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-012",
+        "nama": "Helauni Zuhriskia",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-013",
+        "nama": "Indah Kanisa Putri",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-014",
+        "nama": "Jelsa Rarasati",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-015",
+        "nama": "Jessy Kirana",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-016",
+        "nama": "Karissa Raadhiyaa Hanifa",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-017",
+        "nama": "Kayra Febriani",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-018",
+        "nama": "Kiesha Hikmat Kaisara",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-019",
+        "nama": "Melly Nurshafaah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-020",
+        "nama": "Meyda Syafira Latief",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-021",
+        "nama": "Mohamad Rizki Andriyawan",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-022",
+        "nama": "Muhammad Gumilang Rediana",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-023",
+        "nama": "Muhammad Zalfa Zaelani",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-024",
+        "nama": "Nesa Aliffiana",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-025",
+        "nama": "Raisya Ramadhani Subahagia",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-026",
+        "nama": "Resya Nur Khofifah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-027",
+        "nama": "Rina Nur Novianni",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-028",
+        "nama": "Rivaldo Owen",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-029",
+        "nama": "Salsa Febriani Agustina",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-030",
+        "nama": "Salsabila Mulyani",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-031",
+        "nama": "Silva Aulia",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-032",
+        "nama": "Siti Lailatu Sya'Baniyah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-033",
+        "nama": "Siti Sofiah",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-034",
+        "nama": "Syifa Aurelia Kulsum",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-035",
+        "nama": "Triani Paiyzia Bavi",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK1-036",
+        "nama": "Yusaluna Safira",
+        "kelompok": "pitaloka"
+    },
+    {
+        "id": "AKK2-001",
+        "nama": "Andara Salsa Putri Pratiwi",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-002",
+        "nama": "Aulia Putri Azzahra",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-003",
+        "nama": "Destria Puteri Pamungkas",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-004",
+        "nama": "Devita Indriani",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-005",
+        "nama": "Fadila Rahma Putri",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-006",
+        "nama": "Febriani Cahyaning Wulan",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-007",
+        "nama": "Fulvia Aziza Bhagyana",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-008",
+        "nama": "Hasna Ghaniyah Fayyad",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-009",
+        "nama": "Jelita Ramadhani",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-010",
+        "nama": "Keysha Putri Pratami",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-011",
+        "nama": "Khayara Kirania Azahra",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-012",
+        "nama": "Lina Agina Meylina",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-013",
+        "nama": "M Argha Syauqi Alfawaz",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-014",
+        "nama": "M Rizfa Fauji",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-015",
+        "nama": "Martsa Allifah Khoirunnisa",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-016",
+        "nama": "Meyriska Syifa Azahra",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-017",
+        "nama": "Mia Azhari",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-018",
+        "nama": "Muhamad Fikri Apriadi Nurcahyo",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-019",
+        "nama": "Muhamad Kurnia Maelaki Suparman",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-020",
+        "nama": "Muhammad Abyan Hasby",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-021",
+        "nama": "Muhammad Rizki Akbar",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-022",
+        "nama": "Neng Octaviani",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-023",
+        "nama": "Nesya Aisatun Sapaat",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-024",
+        "nama": "Neyla Nurmala",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-025",
+        "nama": "Neza Azzahra Maryaman",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-026",
+        "nama": "Novita Sri Mulyani",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-027",
+        "nama": "Nurajijah",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-028",
+        "nama": "Qisya Hasna Luthfiyah",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-029",
+        "nama": "Rabia Humaira Nisa",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-030",
+        "nama": "Raisya Febriel Maulida",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-031",
+        "nama": "Risa Nabila",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-032",
+        "nama": "Salsabila Ramadani",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-033",
+        "nama": "Salwa Lestari",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-034",
+        "nama": "Shafa Azzahra Tanjung",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-035",
+        "nama": "Suci Alisya Rusdiana",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK2-036",
+        "nama": "Yara Yobiyana Anugrah",
+        "kelompok": "swaraloka"
+    },
+    {
+        "id": "AKK3-001",
+        "nama": "Anggun Astari Nugraha",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-002",
+        "nama": "Arsyi Mutiara Hafith",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-003",
+        "nama": "Dawia Nurshifa Maharani",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-004",
+        "nama": "Denisa Dian Sastra",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-005",
+        "nama": "Fahd Hafiz Fauzan",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-006",
+        "nama": "Husna Nur Abidah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-007",
+        "nama": "Iraz Visaurim",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-008",
+        "nama": "Keyla Apriliyanti Fata Rani",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-009",
+        "nama": "Liviani Septiani Firdaus",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-010",
+        "nama": "M Siddiq",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-011",
+        "nama": "M. Revaldi Afriliansyah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-012",
+        "nama": "Muhammad Farhan Pradita Rahayu",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-013",
+        "nama": "Nadira Safitri",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-014",
+        "nama": "Nakhliza Nalika Herdiyanti",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-015",
+        "nama": "Neng Naila Rifqiyatillah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-016",
+        "nama": "Novia Aisyah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-017",
+        "nama": "Novisha Siti Tarwiyah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-018",
+        "nama": "Nur Aina Pratiwi Fatimah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-019",
+        "nama": "Phasyvieka Fradisti Quinnara",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-020",
+        "nama": "Pipit Rianti",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-021",
+        "nama": "Putri Nursakila",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-022",
+        "nama": "Rezan Febriansyah Zatnika",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-023",
+        "nama": "Riska Fitriyani",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-024",
+        "nama": "Rizkia Siti Nuraeni",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-025",
+        "nama": "Salsa Sabila",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-026",
+        "nama": "Salsabila Nadifah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-027",
+        "nama": "Salvia Raisya Putri",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-028",
+        "nama": "Salwa Aryani Indah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-029",
+        "nama": "Serin Apriliani",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-030",
+        "nama": "Sheina Rustiani Putri",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-031",
+        "nama": "Shila Safutri",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-032",
+        "nama": "Silma Sania",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-033",
+        "nama": "Siti Rachma",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-034",
+        "nama": "Siti Rahayu Yulianti",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-035",
+        "nama": "Siti Sakira",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK3-036",
+        "nama": "Zahira Fazriah",
+        "kelompok": "laskara"
+    },
+    {
+        "id": "AKK4-001",
+        "nama": "Anindya Zahira Saski",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-002",
+        "nama": "Asad Al Hafiz",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-003",
+        "nama": "Azzahra Nur Apriliani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-004",
+        "nama": "Deviana Hayati",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-005",
+        "nama": "Dewi Kartika",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-006",
+        "nama": "Fatmah Nurul Najmah",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-007",
+        "nama": "Haical Pahruliansyah",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-008",
+        "nama": "Hanny Oktaviani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-009",
+        "nama": "Marsha Nurmulyani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-010",
+        "nama": "Moch Fardan Naazrul Hidayatulloh",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-011",
+        "nama": "Muhammad Hafizh Nur Muslimin",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-012",
+        "nama": "Muhammad Nizar Alfarizi",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-013",
+        "nama": "Neng Kumaila Nurhakimah",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-014",
+        "nama": "Neysila Fauzia",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-015",
+        "nama": "Nilam Astuti Aziz",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-016",
+        "nama": "Nubia Shalum Pra Ramadhani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-017",
+        "nama": "Putri Zahirah Al Futhuh",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-018",
+        "nama": "Ratu Anna Althafunnisa Sumirat",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-019",
+        "nama": "Salsa Bila Ramadhani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-020",
+        "nama": "Salsa Maulida",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-021",
+        "nama": "Sameena Umar",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-022",
+        "nama": "Sarah Amelia",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-023",
+        "nama": "Sendi Landia Putra",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-024",
+        "nama": "Shafa Nida'Ul Aghniya",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-025",
+        "nama": "Shaqia Hafshah Araffa Nazar",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-026",
+        "nama": "Siti Azpira Samsi",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-027",
+        "nama": "Siti Azzahra Nur Aulia",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-028",
+        "nama": "Siti Zahrina Salsabila Ramadani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-029",
+        "nama": "Sivatul Husnah Paujiah Hermansyah",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-030",
+        "nama": "Suci Apriliani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-031",
+        "nama": "Syakiyya Nida Khopiyya",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-032",
+        "nama": "Syifa Siti Nurhayati",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-033",
+        "nama": "Tiara Avrilia",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-034",
+        "nama": "Ulfah Rohimatul Alawiyah",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-035",
+        "nama": "Wiwi Febriyani",
+        "kelompok": "arkana"
+    },
+    {
+        "id": "AKK4-036",
+        "nama": "Yanti Yulianti",
+        "kelompok": "arkana"
+    }
 ]

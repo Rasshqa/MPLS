@@ -1,7 +1,902 @@
 [
-  { "id": "MPLB-001", "nama": "Aisyah Nabila", "kelompok": "pitaloka" },
-  { "id": "MPLB-002", "nama": "Bagus Setiawan", "kelompok": "pitaloka" },
-  { "id": "MPLB-003", "nama": "Citra Lestari", "kelompok": "swaraloka" },
-  { "id": "MPLB-004", "nama": "Deni Firmansyah", "kelompok": "swaraloka" },
-  { "id": "MPLB-005", "nama": "Eka Saputra", "kelompok": "laskara" }
+    {
+        "id": "MPLB1-001",
+        "nama": "ABIRA VANYA SALSABIL",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-002",
+        "nama": "ADITYA SUKMAWIJAYA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-003",
+        "nama": "AI CANTIKA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-004",
+        "nama": "AL FIANNY KHAROMAH PUTRI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-005",
+        "nama": "ALIA SYIBILLA DIYI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-006",
+        "nama": "ANGGUN RAMADHANI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-007",
+        "nama": "AR RAINA NUR FAUZIAS",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-008",
+        "nama": "ARDESTY MUKTIA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-009",
+        "nama": "ARSYA PUTRA Q'AI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-010",
+        "nama": "BELA NOVITASARI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-011",
+        "nama": "DESTI PURNAMA PUTRI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-012",
+        "nama": "DWI ARIANI SALSABILA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-013",
+        "nama": "FAUZAN ASYAM HAMID",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-014",
+        "nama": "FIRLI NUR APRILIA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-015",
+        "nama": "FITRI NURAENI SULAEMAN",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-016",
+        "nama": "INDRI SRI MARLIANI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-017",
+        "nama": "KAINNAN SABIAN DASHA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-018",
+        "nama": "KHANNISA NUHA APRILIA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-019",
+        "nama": "KIANA NANDA AGUSTIN",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-020",
+        "nama": "M AKMAL NURZAMAN",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-021",
+        "nama": "M IKBAL MAULANA REZA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-022",
+        "nama": "MUHAMMAD RIZKI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-023",
+        "nama": "MUHAMMAD RIZVI APRIZA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-024",
+        "nama": "NADIRA AGIS SYAHIRA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-025",
+        "nama": "NIKA VANISA MEILANI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-026",
+        "nama": "NUR NAESA PAIDAH",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-027",
+        "nama": "REVALITA MYRILLA FERDINAL",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-028",
+        "nama": "RISKA AMELIA PUTRI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-029",
+        "nama": "RIZKYA RAMADHAN PUTRI WAHYUDI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-030",
+        "nama": "SALWA ANGGIA SUHERMAN",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-031",
+        "nama": "SHERLY AGUSTINA P",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-032",
+        "nama": "SISKA NUR AMELIA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-033",
+        "nama": "SITI HAPIZAH YULIANTI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-034",
+        "nama": "SITI JAHRA APRILIA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-035",
+        "nama": "TANIA ANANDA",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB1-036",
+        "nama": "ZASKIA RINDIANI",
+        "kelompok": "widyatama"
+    },
+    {
+        "id": "MPLB2-001",
+        "nama": "ADELIA ARIFIN",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-002",
+        "nama": "ADITYA PUTRA RAHARJA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-003",
+        "nama": "AFIFAH LUTFIAH",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-004",
+        "nama": "AJENG AYU LESTARI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-005",
+        "nama": "ALIYA APRILIA ARDIAN",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-006",
+        "nama": "ALLEA CALISTA ZAHRAH",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-007",
+        "nama": "ASKIYA ANAYA PUTRI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-008",
+        "nama": "ASTRID REINATA FUTRI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-009",
+        "nama": "AYPI PADILAH TUNGGARA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-010",
+        "nama": "AYU RATNA KOMALA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-011",
+        "nama": "BAGAS ATHARRAYHAN HAKIM",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-012",
+        "nama": "DILA ANANDA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-013",
+        "nama": "DINDA ULFA MAULANDARI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-014",
+        "nama": "DWINDA RAINA CINTA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-015",
+        "nama": "ERINA NAFIZA RIFANI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-016",
+        "nama": "INTAN SYIFA DESTIA RAHAYU",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-017",
+        "nama": "KHAIRUL KANDIYAS",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-018",
+        "nama": "MARSYA AURORA ROSINI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-019",
+        "nama": "MAWAR ROUDATUL JANNAH",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-020",
+        "nama": "MOCH FAADHIL APRILLIANDI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-021",
+        "nama": "MOZA RETHALIANI PUTRI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-022",
+        "nama": "MUHAMAD SOFIYAN",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-023",
+        "nama": "MUHAMMAD RIZKY KIANU DAFFA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-024",
+        "nama": "MUHAMMAD YOGA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-025",
+        "nama": "NADILA NAWAL MAESYA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-026",
+        "nama": "NATASYA ZAHRA AULIA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-027",
+        "nama": "NAZWA NURFITRIANI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-028",
+        "nama": "NURUL QOLBI MAULIDA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-029",
+        "nama": "RAIHAN RIZKI AKBAR",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-030",
+        "nama": "RAYFFA KAHYA KAYDHAN",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-031",
+        "nama": "RAYSA ULYA ANJANI SYARIF",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-032",
+        "nama": "RINI NURHAYATI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-033",
+        "nama": "SATIRA AYUDIA DARA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-034",
+        "nama": "SHYRA ARNISSA",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-035",
+        "nama": "SITI NUR AULIYA CAHYADI",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB2-036",
+        "nama": "TASYA NABILATUL AZIZAH",
+        "kelompok": "dirgantara"
+    },
+    {
+        "id": "MPLB3-001",
+        "nama": "AFZA DANISY",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-002",
+        "nama": "ANINDYA MALYA FADIN",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-003",
+        "nama": "ANUM SEFTIANA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-004",
+        "nama": "ARINA ADILA PUTRI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-005",
+        "nama": "CHINTYA SYAFIRA NH",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-006",
+        "nama": "CLARA ULI FABYANA SIJABAT",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-007",
+        "nama": "IBNU JAMIL MUTTAQIEN",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-008",
+        "nama": "KAMILA NURGINA PUTRI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-009",
+        "nama": "KHANZA FAIRY ALCALEA MAZID",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-010",
+        "nama": "KINAYA AULIA NURFAHAMSYAH",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-011",
+        "nama": "M ADI HARIRI RAMDANI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-012",
+        "nama": "MELDA ANGGRAENI PUTRI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-013",
+        "nama": "MOCH SHIDIK RIDWAN PURNAMA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-014",
+        "nama": "MUHAMAD RAZKA PRATAMA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-015",
+        "nama": "MUHAMMAD RIZKI PRATAMA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-016",
+        "nama": "MUTYA AYU DESVYANTI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-017",
+        "nama": "NABILA ANJANI ARILIA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-018",
+        "nama": "NAURA TSABITA RAMADHANI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-019",
+        "nama": "NAWAF KHAERUL RAMSYAH",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-020",
+        "nama": "NEISYA INDRIANI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-021",
+        "nama": "QORRY KHOIRUNNISA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-022",
+        "nama": "RAKA RADITIA RAMDANI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-023",
+        "nama": "RESYA NUR SAFITRI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-024",
+        "nama": "REZTA AREZTIA RISWANDI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-025",
+        "nama": "RINDU KEYLA HERMAWAN",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-026",
+        "nama": "SABRINA NEISA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-027",
+        "nama": "SAHAD JULIA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-028",
+        "nama": "SAHLANI NURAZIZAH",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-029",
+        "nama": "SALSHA VIOLITA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-030",
+        "nama": "SHINTIYA PURNAMA DEWI PERATAMA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-031",
+        "nama": "SHYIERA DWIFA SYAFHERA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-032",
+        "nama": "SILVI HIDAYATI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-033",
+        "nama": "SYAHLA NURHANIFAH",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-034",
+        "nama": "VINA KHOIRUNNISA",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-035",
+        "nama": "YENITA ANGGRAENI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB3-036",
+        "nama": "YESI RAHMAWATI",
+        "kelompok": "prakasa"
+    },
+    {
+        "id": "MPLB4-001",
+        "nama": "ABDUL RASYID",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-002",
+        "nama": "ALFIANA NURUL QAMAR",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-003",
+        "nama": "ALIF RIZQI RAMADHAN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-004",
+        "nama": "ANISSA ZAKIA NURMALA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-005",
+        "nama": "DENELVA PUTRI LESTARI",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-006",
+        "nama": "DINDA KHOIRUNNISA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-007",
+        "nama": "DWI MAHARANI SUPIANDI",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-008",
+        "nama": "GIBRAN PUTRA RAMADHAN SULAIMAN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-009",
+        "nama": "HUSNA TSANIA KHOERUNNISA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-010",
+        "nama": "JANETA ADANISHYA ANGELA HARIYADI",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-011",
+        "nama": "JINGGA ATTAYA CAMILA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-012",
+        "nama": "KIANA SHABYYA HAMZAH",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-013",
+        "nama": "M HILMAN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-014",
+        "nama": "MARSYA PUTRI LIANOKTA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-015",
+        "nama": "MAUDI'ASSIDIQIAH",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-016",
+        "nama": "MAULIDA NURAHMAH",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-017",
+        "nama": "MUHAMMAD LUCKY ANANDA FUTRA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-018",
+        "nama": "MUHAMMAD RAFFI FADHILAH",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-019",
+        "nama": "NAJLA FAIZA PUTRI AINI",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-020",
+        "nama": "NURA AMELIA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-021",
+        "nama": "NURUL AENI JAMILAH",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-022",
+        "nama": "PUTRI ASPIRA RAHAYU",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-023",
+        "nama": "RAMIA AGUSTIN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-024",
+        "nama": "RANIA ALVANNISA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-025",
+        "nama": "RIDHO SATRIA HUSNAN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-026",
+        "nama": "RISKA RIHAADATUL AISYA SUJANA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-027",
+        "nama": "RIVA FIRDAUS",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-028",
+        "nama": "SAFA AULIA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-029",
+        "nama": "SAHIRA ANDRIYANA PUTRI",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-030",
+        "nama": "SHERYL AL'TANIA PERMANA",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-031",
+        "nama": "SITI JENAB LISNAWATY",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-032",
+        "nama": "SITI ZAHRANI SALSABILA RAMADANI",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-033",
+        "nama": "SUCI ADAWYAH",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-034",
+        "nama": "SYAKIRA MILADI SYA'BAN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-035",
+        "nama": "WILDA MARIA HASIBUAN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB4-036",
+        "nama": "WILSAN SABILAL MUHTADIN",
+        "kelompok": "yudisthara"
+    },
+    {
+        "id": "MPLB5-001",
+        "nama": "ABDUL RASYID",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-002",
+        "nama": "ALFIANA NURUL QAMAR",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-003",
+        "nama": "ALIF RIZQI RAMADHAN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-004",
+        "nama": "ANISSA ZAKIA NURMALA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-005",
+        "nama": "DENELVA PUTRI LESTARI",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-006",
+        "nama": "DINDA KHOIRUNNISA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-007",
+        "nama": "DWI MAHARANI SUPIANDI",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-008",
+        "nama": "GIBRAN PUTRA RAMADHAN SULAIMAN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-009",
+        "nama": "HUSNA TSANIA KHOERUNNISA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-010",
+        "nama": "JANETA ADANISHYA ANGELA HARIYADI",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-011",
+        "nama": "JINGGA ATTAYA CAMILA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-012",
+        "nama": "KIANA SHABYYA HAMZAH",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-013",
+        "nama": "M HILMAN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-014",
+        "nama": "MARSYA PUTRI LIANOKTA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-015",
+        "nama": "MAUDI'ASSIDIQIAH",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-016",
+        "nama": "MAULIDA NURAHMAH",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-017",
+        "nama": "MUHAMMAD LUCKY ANANDA FUTRA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-018",
+        "nama": "MUHAMMAD RAFFI FADHILAH",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-019",
+        "nama": "NAJLA FAIZA PUTRI AINI",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-020",
+        "nama": "NURA AMELIA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-021",
+        "nama": "NURUL AENI JAMILAH",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-022",
+        "nama": "PUTRI ASPIRA RAHAYU",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-023",
+        "nama": "RAMIA AGUSTIN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-024",
+        "nama": "RANIA ALVANNISA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-025",
+        "nama": "RIDHO SATRIA HUSNAN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-026",
+        "nama": "RISKA RIHAADATUL AISYA SUJANA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-027",
+        "nama": "RIVA FIRDAUS",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-028",
+        "nama": "SAFA AULIA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-029",
+        "nama": "SAHIRA ANDRIYANA PUTRI",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-030",
+        "nama": "SHERYL AL'TANIA PERMANA",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-031",
+        "nama": "SITI JENAB LISNAWATY",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-032",
+        "nama": "SITI ZAHRANI SALSABILA RAMADANI",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-033",
+        "nama": "SUCI ADAWYAH",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-034",
+        "nama": "SYAKIRA MILADI SYA'BAN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-035",
+        "nama": "WILDA MARIA HASIBUAN",
+        "kelompok": "satyawira"
+    },
+    {
+        "id": "MPLB5-036",
+        "nama": "WILSAN SABILAL MUHTADIN",
+        "kelompok": "satyawira"
+    }
 ]

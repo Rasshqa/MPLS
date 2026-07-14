@@ -1,7 +1,532 @@
 [
-  { "id": "TJKT-001", "nama": "Kiki Hermawan", "kelompok": "prakerti" },
-  { "id": "TJKT-002", "nama": "Lina Agustina", "kelompok": "prakerti" },
-  { "id": "TJKT-003", "nama": "M. Rizky", "kelompok": "nirmala" },
-  { "id": "TJKT-004", "nama": "Nisa Salsabila", "kelompok": "nirmala" },
-  { "id": "TJKT-005", "nama": "Oki Pradana", "kelompok": "adistira" }
+    {
+        "id": "TJKT1-001",
+        "nama": "AHMAD FAUZAN",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-002",
+        "nama": "ARASHA LU`LU WIL QOLBY",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-003",
+        "nama": "ARIZKY NURHUDA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-004",
+        "nama": "ARYA NUR PRADANA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-005",
+        "nama": "BAYU JAGAT APIBANYU",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-006",
+        "nama": "DHIKA RAIHAN ALFAZR",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-007",
+        "nama": "FARRAS AHMAD AZZAM",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-008",
+        "nama": "FARREL FAWWAZ FIRJATULOH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-009",
+        "nama": "FEBRIANSYAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-010",
+        "nama": "FIRMANSYAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-011",
+        "nama": "FRINDY DAVINE FERDINAZ",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-012",
+        "nama": "GANJAR IBRAHIM",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-013",
+        "nama": "HADI MAULANA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-014",
+        "nama": "KAYLA AL MASYITA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-015",
+        "nama": "KIRANA PUTRI NURQAWIY",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-016",
+        "nama": "LINTANG BAGJA PRATAMA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-017",
+        "nama": "M AKSO DWI PUTRA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-018",
+        "nama": "M Farel Gunawan",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-019",
+        "nama": "M RAFA URIZKY GINANJAR",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-020",
+        "nama": "M RAFFA RANA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-021",
+        "nama": "M RIVAL VALDIANSYAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-022",
+        "nama": "M Ziyad Al Fatih",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-023",
+        "nama": "MEISYA ELVINA FAUZIAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-024",
+        "nama": "MISBAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-025",
+        "nama": "MOCH FAHRI AZHARI",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-026",
+        "nama": "MOCH LINTANG MAULANA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-027",
+        "nama": "MOCH. DEVIN APRILLIO SASMITA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-028",
+        "nama": "MUHAMAD ALBIDAYAH ADIANSYAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-029",
+        "nama": "MUHAMAD ALWY AL HABSYI",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-030",
+        "nama": "MUHAMAD ARDHANA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-031",
+        "nama": "MUHAMMAD FADIL NUR HAKIM",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-032",
+        "nama": "MUHAMMAD FAIZ ALGHANIANSYAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-033",
+        "nama": "MUHAMMAD FARHAN",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-034",
+        "nama": "NURDIANSYAH",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT1-035",
+        "nama": "SULTAN ALFAN WIZZA PRATAMA",
+        "kelompok": "prakerti"
+    },
+    {
+        "id": "TJKT2-001",
+        "nama": "AKHBAR AZHARIA ERWIYANDRI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-002",
+        "nama": "ALI RAHMAN HIDAYAT",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-003",
+        "nama": "ANUGRAH PUTRA KUSDINAR",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-004",
+        "nama": "ERIK NURFADIEL GUNAWAN (tk 2)",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-005",
+        "nama": "ERZIA MUHAMAD ADIRJA (tk 3)",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-006",
+        "nama": "FATIH TAWAKAL PERMAS JULIANSYAH",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-007",
+        "nama": "KEVIN ABHTA DRAZAT",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-008",
+        "nama": "KEYSHA ANANDA MEILANI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-009",
+        "nama": "M AZHAR FATURAHMAN AKBAR",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-010",
+        "nama": "M DIAS RAMDANI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-011",
+        "nama": "M YUSUF AL KHALID",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-012",
+        "nama": "M. NOSSY JUANDRI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-013",
+        "nama": "M. RAFA ALFARIZI LATIEP",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-014",
+        "nama": "MARIO GATHAN",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-015",
+        "nama": "MOCH ACHTAR ALFARIUZ MUNAWAR",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-016",
+        "nama": "MOCH NAILENDRA AUGUSTA SUKMA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-017",
+        "nama": "MUHAMAD ARYA ROMDONI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-018",
+        "nama": "MUHAMAD FARAND AL MALIK",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-019",
+        "nama": "MUHAMAD ILHAM GUNAWAN",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-020",
+        "nama": "MUHAMAD RAFA PRANAJA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-021",
+        "nama": "MUHAMAD RAPKA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-022",
+        "nama": "Muhamad Rehan",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-023",
+        "nama": "MUHAMMAD DZIKRI FAUZAN",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-024",
+        "nama": "MUHAMMAD DZULFIKRI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-025",
+        "nama": "MUHAMMAD HANIF SOBARI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-026",
+        "nama": "MUHAMMAD RIDWAN ARIFIN",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-027",
+        "nama": "MUHAMMAD ZIKRI AWWAL",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-028",
+        "nama": "Pasha Jatmiko Sofyan",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-029",
+        "nama": "PUTERI AULIA RAHMAN",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-030",
+        "nama": "RAFHKA ADHITYA PUTRA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-031",
+        "nama": "RAHADI AL GHAZALI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-032",
+        "nama": "RENDI ADITYA PERMANA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-033",
+        "nama": "RIKSAN SUHANDI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-034",
+        "nama": "SALSABILA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-035",
+        "nama": "SHINTA MEYLANA",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT2-036",
+        "nama": "YOGA RAMADANI",
+        "kelompok": "nirmala"
+    },
+    {
+        "id": "TJKT3-001",
+        "nama": "CITRA AFHIKA DHEWANTI",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-002",
+        "nama": "KAKA PRADITA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-003",
+        "nama": "M ALIF AL MUHAROM",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-004",
+        "nama": "M FAIZ FARHAN WIBOWO",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-005",
+        "nama": "M IHSAN HAIDAR",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-006",
+        "nama": "M RADZA FIROOS NURHAKIM WAHYU",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-007",
+        "nama": "M. DZULFADLI KHOERUL AZZAM",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-008",
+        "nama": "M. SANDI FIRDAUS",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-009",
+        "nama": "MAULANA SIDIK",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-010",
+        "nama": "MOCH FADLAN SOPIANDI PUTRA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-011",
+        "nama": "MUHAMMAD ALWI RAMADHAN",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-012",
+        "nama": "MUHAMMAD FATHIR",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-013",
+        "nama": "MUHAMMAD NAUFAL NUUR SOFWAN",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-014",
+        "nama": "MUHAMMAD RAFA ABDURAZZAQ",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-015",
+        "nama": "MUHAMMAD SHAAD",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-016",
+        "nama": "PATURRAHMAN",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-017",
+        "nama": "PRABOWOROBI NURJAYA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-018",
+        "nama": "RAFA ADITYA PUTRA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-019",
+        "nama": "RAFA PRATAMA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-020",
+        "nama": "RAFFA ADITYA FAUZI",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-021",
+        "nama": "RAHMAT AFFANDI",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-022",
+        "nama": "RANGGA AKBAR SUNJAYA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-023",
+        "nama": "RAYI RIZKI JULIANSYAH",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-024",
+        "nama": "RAZIB SEPTIADI",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-025",
+        "nama": "REDI PRATAMA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-026",
+        "nama": "REYHAN PUTRA FAUZY",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-027",
+        "nama": "MUHAMMAD SYAGIEF WAJDI",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-028",
+        "nama": "RIFIANSYAH",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-029",
+        "nama": "RIO FATURAHMAN AL MAQSIT",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-030",
+        "nama": "SEKARMADJI MUHAMMAD DJUANDA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-031",
+        "nama": "SRI RAHAYU",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-032",
+        "nama": "SUROH NANGGALA",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-033",
+        "nama": "TAUFIK RAHMAN",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-034",
+        "nama": "TIFFANY",
+        "kelompok": "adistira"
+    },
+    {
+        "id": "TJKT3-035",
+        "nama": "WINDANUR APRILIANI",
+        "kelompok": "adistira"
+    }
 ]

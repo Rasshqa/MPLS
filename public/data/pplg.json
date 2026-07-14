@@ -1,7 +1,512 @@
 [
-  { "id": "PPLG-001", "nama": "Ahmad Fauzi Ramdhan", "kelompok": "yudisthara" },
-  { "id": "PPLG-002", "nama": "Bima Aditya", "kelompok": "yudisthara" },
-  { "id": "PPLG-003", "nama": "Cahya Maulana", "kelompok": "satyawira" },
-  { "id": "PPLG-004", "nama": "Dika Pratama", "kelompok": "satyawira" },
-  { "id": "PPLG-005", "nama": "Erlina Putri", "kelompok": "arkana" }
+    {
+        "id": "PPLG1-001",
+        "nama": "ABIMANYU KHAIRUMAN HIDAYATULLAH",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-002",
+        "nama": "AINUN NAYMAH",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-003",
+        "nama": "AKMAL MAULANA AZZIKRI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-004",
+        "nama": "ANNISA NURLIDIA BERU GT",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-005",
+        "nama": "ARIA MADILLA HELMI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-006",
+        "nama": "DZAKI RAIHAN INSAN KAMIL",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-007",
+        "nama": "DZIKRIAS PUTRA SYAEKA PRATAMA",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-008",
+        "nama": "ERSY NOVIANTI ISTANTO",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-009",
+        "nama": "FAJRI MUHAMAD RIZKI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-010",
+        "nama": "FITRIA GINANJAR",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-011",
+        "nama": "GHIFARY AHNAF SETIAWAN",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-012",
+        "nama": "IRHAM ALIEF NOERDIANSYAH",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-013",
+        "nama": "KAYLA PUTRI ISNAINI HIDAYAT",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-014",
+        "nama": "KEYSHA PUTRI AGUSMAN",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-015",
+        "nama": "M RAFLI PRASTYA",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-016",
+        "nama": "M. BENJAMIN WIRAKUSUMAH",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-017",
+        "nama": "MOCH. FAIDZAL AKBAR",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-018",
+        "nama": "MUHAMAD KHOERULSANI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-019",
+        "nama": "MUHAMMAD AL RIZAL ZAELANI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-020",
+        "nama": "MUHAMMAD AL SULTHON MUMTAZ RAMDANI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-021",
+        "nama": "MUHAMMAD ISNAN ALFARISYI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-022",
+        "nama": "MUHAMMAD NADHIF AQLI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-023",
+        "nama": "MUHAMMAD RIZQY MABSUT JUBAEDI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-024",
+        "nama": "MUHAMMAD ZULFAN KHAIRUL IKHWAN",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-025",
+        "nama": "MUNNA RAMA ALIFKHAN",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-026",
+        "nama": "NAVA NUR ANGGRAENA",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-027",
+        "nama": "RADITYA AHMAD FACHRIZAL",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-028",
+        "nama": "RAFKA MUHAMAD ASLAM",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-029",
+        "nama": "RANDIKA NURRAMADIANTI DANARTO",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-030",
+        "nama": "SATRIA PUTRA TANJUNG SANJAYA",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-031",
+        "nama": "SAYYIDAH EKA PERTIWI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-032",
+        "nama": "WANDYA FRANAWA",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-033",
+        "nama": "WILDAN ADHWA YULIS SETIAWAN",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG1-034",
+        "nama": "ZAHRATUSYIFA NURJANNATI",
+        "kelompok": "larastika"
+    },
+    {
+        "id": "PPLG2-001",
+        "nama": "AFDAN TAJUDIN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-002",
+        "nama": "AGUNG WIRAHADI KUSUMA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-003",
+        "nama": "ALFAN SAPUTRA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-004",
+        "nama": "AMMAR KHALID",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-005",
+        "nama": "AZMI IRSYADIL'ALLAM AS",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-006",
+        "nama": "Bintang Khaleel Gunung Jati",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-007",
+        "nama": "CINDY PEVITA AURERA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-008",
+        "nama": "DYLA ALMANDA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-009",
+        "nama": "FAHAD WILDAN ANWARI",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-010",
+        "nama": "FAWWAZ ARKAN SUGIANTO",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-011",
+        "nama": "KHAIZAM AHNAF SYAKI",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-012",
+        "nama": "LIVIANA AURELYN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-013",
+        "nama": "M ALKA FIRDAUS",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-014",
+        "nama": "M KEANU MAHARDIKA SOPYAN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-015",
+        "nama": "M. RAEYYAN ASSYIDA PUTRARA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-016",
+        "nama": "MISEL FAHRI RAMADAN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-017",
+        "nama": "MOCH CHOIRUL NIZAM",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-018",
+        "nama": "MOCH GILANG PRAMANA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-019",
+        "nama": "MUHAMAD ALBAR RAMDANI",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-020",
+        "nama": "MUHAMAD ILHAM PERMANA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-021",
+        "nama": "MUHAMAD PAISAL",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-022",
+        "nama": "MUHAMMAD AKMAL ARPIAN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-023",
+        "nama": "MUHAMMAD ALIEF GARNAWAN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-024",
+        "nama": "MUHAMMAD FAJRI MAULANA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-025",
+        "nama": "MUHAMMAD TIRTA NURULHUDA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-026",
+        "nama": "NABILA SRI GHALDA DWIFA PUTRI",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-027",
+        "nama": "NURSAHIDIN AZI",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-028",
+        "nama": "QIANO ADNUR PUTRA PRATAMA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-029",
+        "nama": "RAHMA NUR RAMADHANI",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-030",
+        "nama": "RUBI KAYLATUSSITA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-031",
+        "nama": "SALSA AGUSTINA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-032",
+        "nama": "VALIANT AL GHIFARI RAMADHAN",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-033",
+        "nama": "WANOJA DEWI PURWATI SUDRAJAT",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG2-034",
+        "nama": "ZARA SITI SHAFIRA",
+        "kelompok": "wiratama"
+    },
+    {
+        "id": "PPLG3-001",
+        "nama": "ABDULLAH NIZAR ANNAFI",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-002",
+        "nama": "ADI NUGRAHA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-003",
+        "nama": "AHMAD ROFIQU ROHMAN",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-004",
+        "nama": "ALMIRA REZA PAHLEVI",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-005",
+        "nama": "ANDREA XAVIERA SACHI",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-006",
+        "nama": "ARMAN SUGANDI",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-007",
+        "nama": "AZRIEL AL HAFEEZY",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-008",
+        "nama": "Bara Naufal langit Alfiansyah",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-009",
+        "nama": "DESWITA ARYANTI PUTRI MARHAMAH",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-010",
+        "nama": "FADHILLAH AKBAR ADHA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-011",
+        "nama": "FAJRI HIBATULLAH",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-012",
+        "nama": "Gabriell Abdillah Al Fathir Ibnu Purnomo",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-013",
+        "nama": "INTAN RASIPA LISNAWATI",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-014",
+        "nama": "M ALDAN HERDIANSYAH",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-015",
+        "nama": "M. FERDIAN",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-016",
+        "nama": "M. REHAN PRATAMA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-017",
+        "nama": "M. VICKY EPRILLIANDI FAWWAZ ARIFIN",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-018",
+        "nama": "MUHAMAD DIMAS ANGGA SAPUTRA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-019",
+        "nama": "MUHAMAD HAFIDZ RACHMATULLAH",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-020",
+        "nama": "MUHAMAD RAZKA ILHAM",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-021",
+        "nama": "MUHAMMAD A'ADILAH MUDZAKIR",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-022",
+        "nama": "MUHAMMAD FADLAN HASANI MIFTAH",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-023",
+        "nama": "MUHAMMAD FAEYZA AFHAM",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-024",
+        "nama": "MUHAMMAD NOVPRIDAL",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-025",
+        "nama": "MUHAMMAD RAGAWULUNG",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-026",
+        "nama": "MUHAMMAD SHIDQIN ALIYAN ZANQUARS",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-027",
+        "nama": "MUHAMMAD ZIDAN ALVARAZEL",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-028",
+        "nama": "NIRMALA ASTUTI AZIZ",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-029",
+        "nama": "RAFA ABHISTA SYAHPUTRA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-030",
+        "nama": "REZKY GUSTI ANANDA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-031",
+        "nama": "SARAH NUR DELIMA",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-032",
+        "nama": "SINTA NURHANIFAH",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-033",
+        "nama": "SULTHAN ZAKI DARMAWAN",
+        "kelompok": "artasena"
+    },
+    {
+        "id": "PPLG3-034",
+        "nama": "ZALFA ALYA KUSUMA",
+        "kelompok": "artasena"
+    }
 ]

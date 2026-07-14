@@ -1,7 +1,722 @@
 [
-  { "id": "PS-001", "nama": "Fahmi Kurniawan", "kelompok": "cakrabuana" },
-  { "id": "PS-002", "nama": "Gita Amelia", "kelompok": "cakrabuana" },
-  { "id": "PS-003", "nama": "Hadi Syahputra", "kelompok": "jagrawala" },
-  { "id": "PS-004", "nama": "Indah Permatasari", "kelompok": "jagrawala" },
-  { "id": "PS-005", "nama": "Joko Susilo", "kelompok": "mahaprana" }
+    {
+        "id": "PS1-001",
+        "nama": "ADITYA DWI PRAYOGA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-002",
+        "nama": "AIRUL PUTRI ZULFANI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-003",
+        "nama": "ALDO MUH RAMADHAN SUDRAJAT",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-004",
+        "nama": "AMANDA EKA PUTRI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-005",
+        "nama": "ARLA APRILIA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-006",
+        "nama": "BINTANG ADITIA RUSLI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-007",
+        "nama": "CINTA NUR SIFHA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-008",
+        "nama": "DINA AULIA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-009",
+        "nama": "FADILLAH SITI NURJANAH",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-010",
+        "nama": "FADLAN AKMA MAULANA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-011",
+        "nama": "HAEVA PUTRI RAMADANI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-012",
+        "nama": "KANAYA AULIA ZAHIRA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-013",
+        "nama": "M AZRIL PRATAMA PUTRA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-014",
+        "nama": "M RANGGA PRASETYA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-015",
+        "nama": "MIKHAIL MUZIKA GEMPAR GALUNG",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-016",
+        "nama": "MOCHAMMAD RIZAL RAMDANI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-017",
+        "nama": "MOCHAMMAD RIZQI ARIFIN",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-018",
+        "nama": "MOH AFRIJAL PRATAMA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-019",
+        "nama": "MUHAMAD ALDYANSAH MULYANA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-020",
+        "nama": "MUHAMAD ALKA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-021",
+        "nama": "MUHAMAD BINTANG PRAKOSO",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-022",
+        "nama": "MUHAMMAD DIAZ FARSHAD",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-023",
+        "nama": "MUHAMMAD IJBAR FARIQ BAKHRI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-024",
+        "nama": "NAUFAL ARISANDI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-025",
+        "nama": "NAZHATAFSA NUSHRON WAHID",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-026",
+        "nama": "NAZWA APRILIANI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-027",
+        "nama": "RADELA AURELIA SUHENDAR",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-028",
+        "nama": "SEIRA NURAZIZAH RAHMAT",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-029",
+        "nama": "SIFA ASHARI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-030",
+        "nama": "SILA WASIAH",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-031",
+        "nama": "SITI NUR AZIZAH",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-032",
+        "nama": "SITI ULPA SADIAH",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-033",
+        "nama": "SITI ZAHRA NIA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-034",
+        "nama": "SYAFA KHAURA KANZA BELADINA",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-035",
+        "nama": "SYAKIRA APRILIA PUTRI",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS1-036",
+        "nama": "WILDAN MUHAMMAD HASAN",
+        "kelompok": "arunika"
+    },
+    {
+        "id": "PS2-001",
+        "nama": "ADJIE NURWENDA IRAWAN",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-002",
+        "nama": "ALBIO GISKI ASYAKUR",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-003",
+        "nama": "ANDINI PUTRI SUGIHARTI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-004",
+        "nama": "ARSYA PUTRA PERMANA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-005",
+        "nama": "CECILLE KIRANA SALSABILA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-006",
+        "nama": "JIBRIEL AQILA GUMILAR",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-007",
+        "nama": "M ALDIAN PRATAMA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-008",
+        "nama": "M RAFA SYABANI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-009",
+        "nama": "M RIZKI FADILAH",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-010",
+        "nama": "M. RAIFAN MULYADI PUTRA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-011",
+        "nama": "M. VIQRI HERLAN SYAHPUTRA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-012",
+        "nama": "MELINDA SAFITRI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-013",
+        "nama": "MOCH ANDRIANA MALIK",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-014",
+        "nama": "MUHAMAD HARDIANSYAH PERMANA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-015",
+        "nama": "MUHAMAD RIZKY SUDRAJAT",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-016",
+        "nama": "MUHAMMAD ADZKIA ALIF ROHMAT",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-017",
+        "nama": "MUHAMMAD RASYA RAMDANI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-018",
+        "nama": "NADIA ARTANTI ASLIMAH",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-019",
+        "nama": "NADIRA NURFITRI SAKINA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-020",
+        "nama": "NATASYA NAJHARANI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-021",
+        "nama": "NAYLA PUTRI ROSDIANA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-022",
+        "nama": "NAZWA AULIA KHOIRUNNISA SYAHIDAH",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-023",
+        "nama": "NENG FATMAWTI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-024",
+        "nama": "PUTRI REGISHA NUR'ASYFA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-025",
+        "nama": "RADITYA RANGGA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-026",
+        "nama": "RANDIANA RAHMAT",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-027",
+        "nama": "RAYSHA FUTRI YOHANA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-028",
+        "nama": "RIAN SETIAWAN",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-029",
+        "nama": "SAH REZA ISKANDAR",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-030",
+        "nama": "SANI NURHASNA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-031",
+        "nama": "SELLA MARIAM",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-032",
+        "nama": "SITA RAHMI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-033",
+        "nama": "SITI NUR LAILA",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-034",
+        "nama": "SYIFA NURIL AZMIYYAH",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-035",
+        "nama": "TIARA SASKIA PRAMESWARI",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS2-036",
+        "nama": "YOSEPHINE SIAHAAN",
+        "kelompok": "cakrabuana"
+    },
+    {
+        "id": "PS3-001",
+        "nama": "ADIL JAELANI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-002",
+        "nama": "AHMAD RISFI RAMDHANI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-003",
+        "nama": "AL MIRA FITRI NURAHMADHINA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-004",
+        "nama": "ALBERTINUS SAGALA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-005",
+        "nama": "ALVIAN ADITYA NUGRAHA NURUL ISMAN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-006",
+        "nama": "ALYA AULIA TOHIRIAH",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-007",
+        "nama": "ARDINA RAISA KARIMA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-008",
+        "nama": "ARISMAWATI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-009",
+        "nama": "ASSIFA NURLITA SARI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-010",
+        "nama": "BINTANG GABRILIANSYAH PUTRA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-011",
+        "nama": "CALLYSTHA CHIARA AVISA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-012",
+        "nama": "DEPIRA DWI SAPIRA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-013",
+        "nama": "FEBRI NUR ILHAM",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-014",
+        "nama": "ILHAM AWALUDIN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-015",
+        "nama": "M ARSY SABUMI ALAM",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-016",
+        "nama": "M NIZAM JUNIANSYAH SUHERMAN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-017",
+        "nama": "M. ARFA TYAS MAULADI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-018",
+        "nama": "MEYRA ANISA FIRDAUS",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-019",
+        "nama": "MUHAMAD RIZKI RAEHAN SUBARNA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-020",
+        "nama": "MUHAMAD SAMSUL ARIFIN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-021",
+        "nama": "MUHAMMAD ADEN ABDURROHMAN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-022",
+        "nama": "MUHAMMAD DENIS PRATAMA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-023",
+        "nama": "MUHAMMAD DZIKRI IRAWAN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-024",
+        "nama": "MUHAMMAD LUTHFI ALFARISI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-025",
+        "nama": "NAVISA ADAWIYAH",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-026",
+        "nama": "PURNAMA SARI AYU",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-027",
+        "nama": "PUTRI INNAYAH NUR FIRDAUS",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-028",
+        "nama": "RAINALD RAHARDIAN TRIYADI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-029",
+        "nama": "RANGGA YUSTISIO",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-030",
+        "nama": "RINI ANGRAENI NUGRAHA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-031",
+        "nama": "RIZKI AHDAN AZIZAN",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-032",
+        "nama": "RIZKIYANA RAYINA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-033",
+        "nama": "SERLY ANDRIANI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-034",
+        "nama": "SITI ANDAENI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-035",
+        "nama": "SYIFA NURHANA",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS3-036",
+        "nama": "YAYANG NURHAYATI",
+        "kelompok": "jagrawala"
+    },
+    {
+        "id": "PS4-001",
+        "nama": "ADE LIA JAMALIYAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-002",
+        "nama": "AGUNG ALI MUZAKI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-003",
+        "nama": "ALITA NURULHUDA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-004",
+        "nama": "ANISA PUTRI NURJANAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-005",
+        "nama": "AZAHRA RISMA TUSHITA MAULIDA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-006",
+        "nama": "BARIQ JAMAAZZAIR YANIHAN",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-007",
+        "nama": "DESMI NURRAHMAWATI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-008",
+        "nama": "DESWITA DIAH KHAIRANI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-009",
+        "nama": "ERINA FAKHRUN NISA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-010",
+        "nama": "FARA FADILA ALKHANSA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-011",
+        "nama": "FEBRIAN SIDIQ DWI PUTRA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-012",
+        "nama": "FIRZA ZILVIA SEPTIANSYAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-013",
+        "nama": "HILMAN MAULANA S",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-014",
+        "nama": "IHSAN SURYA PERMANA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-015",
+        "nama": "KAMILA FAUZIAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-016",
+        "nama": "KHIDHIRAH SULTANIA RAWAL",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-017",
+        "nama": "M ILHAM MAULIDAN AL-ZAPAR",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-018",
+        "nama": "M RIFKI FADILLA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-019",
+        "nama": "MUHAMAD HILMI PATSA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-020",
+        "nama": "MUHAMAD SIDIQ ZULFIQAR",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-021",
+        "nama": "MUHAMMAD AZZAM FADHILAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-022",
+        "nama": "MUHAMMAD CASILAS RIDWANSYAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-023",
+        "nama": "MUHAMMAD FITRAH HAMZAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-024",
+        "nama": "NADYA ZAKHROTUNNISA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-025",
+        "nama": "NEISYA PUSPITA SARI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-026",
+        "nama": "PIRDAUS",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-027",
+        "nama": "RAFI SYA'BI MUGHNI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-028",
+        "nama": "REPA SELFIA NURHALIZA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-029",
+        "nama": "RIFKI CAHYA RAMDANI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-030",
+        "nama": "RISMA FEBRIYANTI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-031",
+        "nama": "RIZKI MUGNI ALHADI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-032",
+        "nama": "RIZKY AKBAR MULYANA",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-033",
+        "nama": "SATRIALOKA BAGJA PAMUNGKAS",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-034",
+        "nama": "SHAFA NURANI",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-035",
+        "nama": "SITI SALAMAH",
+        "kelompok": "mahaprana"
+    },
+    {
+        "id": "PS4-036",
+        "nama": "ZAHRATUN NISA",
+        "kelompok": "mahaprana"
+    }
 ]

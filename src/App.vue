@@ -478,7 +478,6 @@ onUnmounted(() => {
                   :key="idx"
                   class="mentor-photo-item"
                 >
-                  <img :src="mentor.foto" :alt="mentor.nama" class="mentor-photo-img" />
                   <span class="mentor-photo-name">{{ mentor.nama }}</span>
                 </div>
               </div>

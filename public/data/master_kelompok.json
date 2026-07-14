@@ -1,138 +1,230 @@
 {
-  "widyatama": {
-    "nama": "Widyatama",
-    "mentor": [
-      { "nama": "Mutia Nur Kamilah", "foto": "https://placehold.co/150" },
-      { "nama": "Nufitri Amelia P", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-widyatama"
-  },
-  "dirgantara": {
-    "nama": "Dirgantara",
-    "mentor": [
-      { "nama": "Erika Larisa", "foto": "https://placehold.co/150" },
-      { "nama": "Chairunnisa Salsabila P", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-dirgantara"
-  },
-  "prakasa": {
-    "nama": "Prakasa",
-    "mentor": [
-      { "nama": "M. Nizar Khadafi", "foto": "https://placehold.co/150" },
-      { "nama": "Zahra Muktafia Nurjaman", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-prakasa"
-  },
-  "yudisthara": {
-    "nama": "Yudisthara",
-    "mentor": [
-      { "nama": "Kikania Rebee M", "foto": "https://placehold.co/150" },
-      { "nama": "Shofi Siti Nur M", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-yudisthara"
-  },
-  "satyawira": {
-    "nama": "Satyawira",
-    "mentor": [
-      { "nama": "Rashqa Andrean Fitrah s", "foto": "https://placehold.co/150" },
-      { "nama": "Rasya Anjani Putri", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-satyawira"
-  },
-  "pitaloka": {
-    "nama": "Pitaloka",
-    "mentor": [
-      { "nama": "Meilani Setiawan", "foto": "https://placehold.co/150" },
-      { "nama": "Ghiyas Innamul Haq", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-pitaloka"
-  },
-  "swaraloka": {
-    "nama": "Swaraloka",
-    "mentor": [
-      { "nama": "Nadia Awalia", "foto": "https://placehold.co/150" },
-      { "nama": "Amsya Nurhafiza", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-swaraloka"
-  },
-  "laskara": {
-    "nama": "Laskara",
-    "mentor": [
-      { "nama": "Hanny Inayah", "foto": "https://placehold.co/150" },
-      { "nama": "Siti Chinthya Nur Amalia", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-laskara"
-  },
-  "arkana": {
-    "nama": "Arkana",
-    "mentor": [
-      { "nama": "Nesya Kirani Nurrofi", "foto": "https://placehold.co/150" },
-      { "nama": "Sakila Khumaira Riswanti", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-arkana"
-  },
-  "cakrabuana": {
-    "nama": "Cakrabuana",
-    "mentor": [
-      { "nama": "Widiyati", "foto": "https://placehold.co/150" },
-      { "nama": "Fania Ramdhan", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-cakrabuana"
-  },
-  "jagrawala": {
-    "nama": "Jagrawala",
-    "mentor": [
-      { "nama": "Rengganis Salindri S", "foto": "https://placehold.co/150" },
-      { "nama": "Vanesha Deliana Fitri", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-jagrawala"
-  },
-  "mahaprana": {
-    "nama": "Mahaprana",
-    "mentor": [
-      { "nama": "Nacila Septyana", "foto": "https://placehold.co/150" },
-      { "nama": "Aura Seftiani", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-mahaprana"
-  },
-  "prakerti": {
-    "nama": "Prakerti",
-    "mentor": [
-      { "nama": "Suci Fitriani", "foto": "https://placehold.co/150" },
-      { "nama": "Fuzia Septirhamdona", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-prakerti"
-  },
-  "nirmala": {
-    "nama": "Nirmala",
-    "mentor": [
-      { "nama": "Nikeisha Laiqa F", "foto": "https://placehold.co/150" },
-      { "nama": "Kayla Ramadhani Putri", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-nirmala"
-  },
-  "adistira": {
-    "nama": "Adistira",
-    "mentor": [
-      { "nama": "Jihan Nuraeni", "foto": "https://placehold.co/150" },
-      { "nama": "Dinda Yasma F", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-adistira"
-  },
-  "larastika": {
-    "nama": "Larastika",
-    "mentor": [
-      { "nama": "Siti Apipah", "foto": "https://placehold.co/150" },
-      { "nama": "Syafa Keyla Anjani", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-larastika"
-  },
-  "wiratama": {
-    "nama": "Wiratama",
-    "mentor": [
-      { "nama": "Ridho Priatna", "foto": "https://placehold.co/150" },
-      { "nama": "Resti Suswanti", "foto": "https://placehold.co/150" }
-    ],
-    "link_wa": "https://chat.whatsapp.com/example-wiratama"
-  }
+    "widyatama": {
+        "nama": "Widyatama",
+        "mentor": [
+            {
+                "nama": "Mutia Nur Kamilah"
+            },
+            {
+                "nama": "Nufitri Amelia P"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/En4lWJvfFEuLT4MGkBf0nV?s=cl&p=a&mlu=2"
+    },
+    "dirgantara": {
+        "nama": "Dirgantara",
+        "mentor": [
+            {
+                "nama": "Erika Larisa"
+            },
+            {
+                "nama": "Chairunnisa Salsabila P"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/IgyvNJbkvvyJ3mzISwGWQP?s=cl&p=a&mlu=0"
+    },
+    "prakasa": {
+        "nama": "Prakasa",
+        "mentor": [
+            {
+                "nama": "M. Nizar Khadafi"
+            },
+            {
+                "nama": "Zahra Muktafia Nurjaman"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/DRBRf74BVd10riGxylc5rK?s=cl&p=a&mlu=1&amv=2"
+    },
+    "yudisthara": {
+        "nama": "Yudisthara",
+        "mentor": [
+            {
+                "nama": "Suci Fitriani"
+            },
+            {
+                "nama": "Fuzia Septirhamdona"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/EcktErN6pua554qSDHIyaK?s=cl&p=a&mlu=4"
+    },
+    "satyawira": {
+        "nama": "Satyawira",
+        "mentor": [
+            {
+                "nama": "Rashqa Andrean Fitrah s"
+            },
+            {
+                "nama": "Rasya Anjani Putri"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/INAuopRXlDf1WJaO7KipMl"
+    },
+    "pitaloka": {
+        "nama": "Pitaloka",
+        "mentor": [
+            {
+                "nama": "Meilani Setiawan"
+            },
+            {
+                "nama": "Ghiyas Innamul Haq"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/H9HEuCT89oZ2kzP3N9kbr3?s=cl&p=a&ilr=2&amv=0"
+    },
+    "swaraloka": {
+        "nama": "Swaraloka",
+        "mentor": [
+            {
+                "nama": "Nadia Awalia"
+            },
+            {
+                "nama": "Amsya Nurhafiza"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/HIcEWwp10JJ3q9R5GVG9oJ"
+    },
+    "laskara": {
+        "nama": "Laskara",
+        "mentor": [
+            {
+                "nama": "Hanny Inayah"
+            },
+            {
+                "nama": "Siti Chinthya Nur Amalia"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/CaQxuqetiEOChsvvbu3seg?s=cl&p=a&mlu=2&amv=3"
+    },
+    "arkana": {
+        "nama": "Arkana",
+        "mentor": [
+            {
+                "nama": "Nesya Kirani Nurrofi"
+            },
+            {
+                "nama": "Sakila Khumaira Riswanti"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/LKPoaRpePj88k2EvlkTf07?s=cl&p=a&ilr=2"
+    },
+    "arunika": {
+        "nama": "Arunika",
+        "mentor": [
+            {
+                "nama": "Keisha Adya \u041c\u0435cca"
+            },
+            {
+                "nama": "Nazwa Fauziah"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/ECOYFKw3SKkFJE7JRg1xXj?s=cl&p=a&ilr=1&amv=1"
+    },
+    "cakrabuana": {
+        "nama": "Cakrabuana",
+        "mentor": [
+            {
+                "nama": "Widiyati"
+            },
+            {
+                "nama": "Fania Ramdhan"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/HssVJfk4d6M5GTOe5M61Tq?s=cl&p=a&mlu=1"
+    },
+    "jagrawala": {
+        "nama": "Jagrawala",
+        "mentor": [
+            {
+                "nama": "Rengganis Salindri S"
+            },
+            {
+                "nama": "Vanesha Deliana Fitri"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/En4lWJvfFEuLT4MGkBf0nV?s=cl&p=a&mlu=2"
+    },
+    "mahaprana": {
+        "nama": "Mahaprana",
+        "mentor": [
+            {
+                "nama": "Nacila Septyana"
+            },
+            {
+                "nama": "Aura Seftiani"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/KOBCxLTXyzsLukZZl1Bgzd?s=cl&p=a&ilr=1"
+    },
+    "prakerti": {
+        "nama": "Prakerti",
+        "mentor": [
+            {
+                "nama": "Kikania Rebee M"
+            },
+            {
+                "nama": "Shofi Siti Nur M"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/FcFooX34GhDJzVxLG9z8jO"
+    },
+    "nirmala": {
+        "nama": "Nirmala",
+        "mentor": [
+            {
+                "nama": "Nikeisha Laiqa F"
+            },
+            {
+                "nama": "Kayla Ramadhani Putri"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/Kk2A0Cz7Z3SCRceWao7NQK?s=cl&p=a&mlu=0"
+    },
+    "adistira": {
+        "nama": "Adistira",
+        "mentor": [
+            {
+                "nama": "Jihan Nuraeni"
+            },
+            {
+                "nama": "Dinda Yasma F"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/CXRANPBAdF3KtcIkT7iITu"
+    },
+    "larastika": {
+        "nama": "Larastika",
+        "mentor": [
+            {
+                "nama": "Siti Apipah"
+            },
+            {
+                "nama": "Syafa Keyla Anjani"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/Dj4DumznCzp5mOlOZUz6ny?s=cl&p=a&mlu=4"
+    },
+    "wiratama": {
+        "nama": "Wiratama",
+        "mentor": [
+            {
+                "nama": "Ridho Priatna"
+            },
+            {
+                "nama": "Resti Suswanti"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/ICGKh3SUX7XKzXW9iBhDeT"
+    },
+    "artasena": {
+        "nama": "Artasena",
+        "mentor": [
+            {
+                "nama": "Sandra Wulan Salsabila"
+            },
+            {
+                "nama": "Siti Fadilah"
+            }
+        ],
+        "link_wa": "https://chat.whatsapp.com/KvHCiBvRfS239JNku3A74z"
+    }
 }
